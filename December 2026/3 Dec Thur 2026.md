@@ -1,4 +1,4 @@
-![[Pasted image 20261204203821.png]]
+![Pasted image 20261204203821](../Pasted%20image%2020261204203821.png)
 
 #### Asian
 ### Bearish Re-Accumulation, Dual-Sided Liquidity Engineering & Continuation
@@ -15,10 +15,10 @@
     
 - **Sweep of Asian Open Buy-Side Liquidity:** Following the H1 IFVG reaction, price expanded higher to purge the resting buy-side liquidity (BSL) pooled above the equal highs engineered during the first three hours of the Asian session.
 
-![[Pasted image 20261204204350.png]]![[Pasted image 20261204204353.png]]However, we are not actively trading AUDUSD during london.![[Pasted image 20261204204402.png]]
+![Pasted image 20261204204350](../Pasted%20image%2020261204204350.png)![Pasted image 20261204204353](../Pasted%20image%2020261204204353.png)However, we are not actively trading AUDUSD during london.![Pasted image 20261204204402](../Pasted%20image%2020261204204402.png)
 
 #### New York 9:30 EST
-![[Pasted image 20261204205700.png]]
+![Pasted image 20261204205700](../Pasted%20image%2020261204205700.png)
 
 ### Internal Liquidity Sweep, IFVG Inversion & Target Filtering Review
 
@@ -28,7 +28,7 @@
     
 - **Trade Filtering & Target Discipline:** Despite the clean IFVG reaction, I elected to pass on the long setup because there were no clean resting liquidity pools to the left inside or above the bearish expansion leg—leaving no high-probability draw on liquidity (DOL) or well-defined take-profit target to justify execution.
 
-![[Pasted image 20261204210736.png]]
+![Pasted image 20261204210736](../Pasted%20image%2020261204210736.png)
 
 ### Retail Support Liquidity Pool & IFVG + FVG Distribution Breakdown
 

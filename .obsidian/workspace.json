@@ -36,6 +36,32 @@
             }
           },
           {
+            "id": "7f213ec1f3469742",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "December 2026/4 Dec Fri 2026 EURUSD.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "4 Dec Fri 2026 EURUSD"
+            }
+          },
+          {
+            "id": "7a3fc307707b9ff8",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Pasted image 20261204203821.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20261204203821"
+            }
+          },
+          {
             "id": "ee5bfc40aec0058c",
             "type": "leaf",
             "state": {
@@ -48,7 +74,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -126,7 +152,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "December 2026/Daily Movement.md",
+                "file": "December 2026/2 Dec Wed 2026.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -188,7 +214,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "December 2026/Daily Movement.md",
+                "file": "December 2026/2 Dec Wed 2026.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -205,6 +231,16 @@
               "state": {},
               "icon": "git-pull-request",
               "title": "Source Control"
+            }
+          },
+          {
+            "id": "33946d6d0e4f68b3",
+            "type": "leaf",
+            "state": {
+              "type": "git-history-view",
+              "state": {},
+              "icon": "history",
+              "title": "History"
             }
           }
         ],
@@ -224,37 +260,38 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "copilot:Open Copilot Chat": false,
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3889d561b0e6852a",
+  "active": "7f213ec1f3469742",
   "lastOpenFiles": [
     "December 2026/3 Dec Thur 2026.md",
+    "December 2026/2 Dec Wed 2026.md",
+    "20261118020656.png",
+    "Pasted image 20261203105302.png",
+    "December 2026/4 Dec Fri 2026 EURUSD.md",
+    "Pasted image 20261212123758.png",
+    "20261203_105002.png",
+    "Pasted image 20261204203821.png",
+    "Excalidraw/Drawing 2026-12-12 10.59.07.excalidraw.md",
+    "Excalidraw",
+    "December 2026/11 Dec Fri 2026.md",
+    "December 2026/7 December Monday 2026.md",
+    "December 2026/8 Dec Tuesday 2026.md",
+    "December 2026/Daily Movement.md",
     "November 2026/10 Tuesday November 2026.md",
     "Fundamentals/Learning Fundamentals.md",
     "Fundamentals/December Outlook.md",
-    "December 2026/Daily Movement.md",
-    "December 2026/7 December Monday 2026.md",
-    "December 2026/4 Dec Fri 2026 EURUSD.md",
-    "December 2026/11 Dec Fri 2026.md",
     "Pasted image 20261211220433.png",
     "Untitled.base",
     "Untitled.md",
-    "December 2026/8 Dec Tuesday 2026.md",
     "table-export-001.csv",
     "Fundamentals/Untitled.md",
     "Pasted image 20261211223518.png",
     "Pasted image 20261211223049.png",
     "Pasted image 20261211222529.png",
     "Pasted image 20261211222432.png",
-    "Pasted image 20261211221923.png",
-    "Pasted image 20261211221513.png",
-    "Pasted image 20261211221025.png",
-    "Pasted image 20261211220826.png",
-    "Pasted image 20261211220244.png",
     "Fundamentals",
-    "December 2026/2 Dec Wed 2026.md",
     "December 2026",
     "November 2026/13 Friday Nov 2026.md",
     "November 2026/12 Thur Nov 2026.md",

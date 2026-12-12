@@ -1,5 +1,6 @@
 [
   "obsidian-table-to-csv-exporter",
   "obsidian-excalidraw-plugin",
-  "obsidian-git"
+  "obsidian-git",
+  "obsidian-link-converter"
 ]
