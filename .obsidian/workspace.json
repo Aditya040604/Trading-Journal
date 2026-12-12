@@ -1,0 +1,265 @@
+{
+  "main": {
+    "id": "cf8fa8af4b574a69",
+    "type": "split",
+    "children": [
+      {
+        "id": "922e21f737f20cb5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "04b23b203c63a555",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "November 2026/11 Wed Nov 2026.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "11 Wed Nov 2026"
+            }
+          },
+          {
+            "id": "3889d561b0e6852a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "December 2026/Daily Movement.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Daily Movement"
+            }
+          },
+          {
+            "id": "ee5bfc40aec0058c",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.0"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.0"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "53cb92633199409b",
+    "type": "split",
+    "children": [
+      {
+        "id": "2862ed8b86c9de53",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ee71fed8688c6f48",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d8ffdac75bba4e3e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "87df068cd77b4ed4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "3e7df7152fc0f193",
+    "type": "split",
+    "children": [
+      {
+        "id": "0d02b97ec2548c76",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2b011754206d4490",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "December 2026/Daily Movement.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "0a54c9d4298015eb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "November 2026/9 Nov 2026.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "29a99e35c643108f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "cec500a1caf4d926",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "72cadd317165ee05",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "December 2026/Daily Movement.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "9501370911d9b286",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "copilot:Open Copilot Chat": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "3889d561b0e6852a",
+  "lastOpenFiles": [
+    "December 2026/3 Dec Thur 2026.md",
+    "November 2026/10 Tuesday November 2026.md",
+    "Fundamentals/Learning Fundamentals.md",
+    "Fundamentals/December Outlook.md",
+    "December 2026/Daily Movement.md",
+    "December 2026/7 December Monday 2026.md",
+    "December 2026/4 Dec Fri 2026 EURUSD.md",
+    "December 2026/11 Dec Fri 2026.md",
+    "Pasted image 20261211220433.png",
+    "Untitled.base",
+    "Untitled.md",
+    "December 2026/8 Dec Tuesday 2026.md",
+    "table-export-001.csv",
+    "Fundamentals/Untitled.md",
+    "Pasted image 20261211223518.png",
+    "Pasted image 20261211223049.png",
+    "Pasted image 20261211222529.png",
+    "Pasted image 20261211222432.png",
+    "Pasted image 20261211221923.png",
+    "Pasted image 20261211221513.png",
+    "Pasted image 20261211221025.png",
+    "Pasted image 20261211220826.png",
+    "Pasted image 20261211220244.png",
+    "Fundamentals",
+    "December 2026/2 Dec Wed 2026.md",
+    "December 2026",
+    "November 2026/13 Friday Nov 2026.md",
+    "November 2026/12 Thur Nov 2026.md",
+    "November 2026/11 Wed Nov 2026.md",
+    "November 2026/9 Monday Nov 2026.md",
+    "November 2026"
+  ]
+}
